@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=>, initial-scale=1.0">
+  <title>FORM PENDAFTARAN</title>
+</head>
+<body>
+    <h2>FORM PENDAFTARAN</h2>
+    <FORM action="#" method="POST">
+      <table>
+      <!--Input Nama depan-->
+      <tr>
+        <td><label for="Nama_depan">Nama depan</label></td>
+        <td><input type="Teks" id="Nama_depan" name="Nama_depan"></td>
+      </tr>
+      <!--Input Nama belakang-->
+      <tr>
+        <td><label for="Nama_belakang">Nama belakang</label></td>
+        <td><input type="teks" id="Nama_belakang" name="Nama_belakang"></td>
+      </tr>
+      <!--Input password-->
+      <tr>
+        <td><label for="Password">Password</label></td>
+        <td><input type='Teks' id="Password" name="Password"></td>
+      </tr>
+      <!--Alamat(textarea)-->
+      <tr>
+        <td><label for='Alamat'>Alamat</label></td>
+        <td><textarea id="Alamat" name="Alamat" rows="4" cols="22"></textarea></td>
+      </tr>
+      <!--checkbox Olahraga Favorit-->
+        <tr>
+        <td>Olahraga Favorit</td>
+        <td>
+          <input type="checkbox" id="sepakbola" name="olahraga[]" value="sepakbola" />
+          <label for="sepakbola">Sepak Bola</label><br />
+          <input type="checkbox" id="tenis" name="olahraga[]" value="tenis" />
+          <label for="tenis">Tenis</label><br />
+          <input type="checkbox" id="bulu_tangkis" name="olahraga[]" value="bulu_tangkis" />
+          <label for="bulu_tangkis">Bulu Tangkis</label>
+        </td>
+      </tr>
+     <!-- Jenis Kelamin -->
+      <tr>
+       <td><label>Jenis Kelamin</label></td>
+        <td>
+          <input type="radio" id="Pria" name="Gender" value="Pria">
+          <label for="Pria">Pria</label>
+          <input type="radio" id="Wanita" name="Gender" value="Wanita">
+         <label for="Wanita">Wanita</label>
+        </td>
+      </tr>
+    <!--Dropdown Pilihan olahraga-->
+    <tr>
+      <td><label for="Pilihan Olahraga">Pilihan Olaharaga</label></td>
+      <td><select id="Pilihan Olahraga" name="Pilihan Olahraga">
+        <option value="sepak_bola">Sepak Bola</option>
+        <option value="Tenis">Tenis</option>
+        <option value="Bulu_Tangkis">Bulu Tangkis</option>
+      </select>
+      </option>
+    </tr>
+    <!--Tombol submit dan reset-->
+   <tr>
+       <td colspan="2" style="text-align: center;">
+       <input type="submit" value="Simpan">
+       <input type="reset" value="Reset">
+       <input type="button" value="Batal" onclick="window.location.href='index.html';">
+        
+        </td>
+      </tr>
+    </FORM>
+  </table>
+</body>     
+</html>
